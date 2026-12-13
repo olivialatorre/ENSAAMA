@@ -913,10 +913,10 @@ AFRAME.registerComponent('disintegrate', {
     </a-entity>
 
 
-    <!-- base douce et sombre -->
+    
     <a-light type="ambient" color="#445" intensity="0.4"></a-light>
 
-    <!-- lumière chaude de bureau, au-dessus du bureau -->
+    
     <a-light id="lampe" type="point" color="white" intensity="0.5" distance="5" position="0 1.461 -0.005" light="decay: 2; distance: 6.52"></a-light>
 
 
@@ -936,7 +936,7 @@ AFRAME.registerComponent('disintegrate', {
     const scene = document.querySelector('a-scene');
 
     function startTimeline() {
-      // fov augmente
+      // fov +
       setTimeout(() => {
         document.querySelector('a-camera').setAttribute('animation__fov', {
           property: 'camera.fov',
@@ -947,7 +947,7 @@ AFRAME.registerComponent('disintegrate', {
         });
       }, 40000);
 
-      // fov diminue
+      // fov -
       setTimeout(() => {
         document.querySelector('a-camera').setAttribute('animation__fov_inverse', {
           property: 'camera.fov',
